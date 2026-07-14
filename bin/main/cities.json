@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Istanbul",
+    "population": 15719600,
+    "area": 5343,
+    "temperature": 20,
+    "weather": "SUNNY"
+  },
+  {
+    "name": "Gazze",
+    "population": 2180400,
+    "area": 70.9,
+    "temperature": 22,
+    "weather": "CLOUDY"
+  },
+  {
+    "name": "Kudüs",
+    "population": 981711,
+    "area": 126,
+    "temperature": 18,
+    "weather": "RAINY"
+  },
+  {
+    "name": "Ankara",
+    "population": 5317215,
+    "area": 25615,
+    "temperature": 14,
+    "weather": "CLOUDY"
+  },
+  {
+    "name": "Gaziantep",
+    "population": 1835508,
+    "area": 6778.91,
+    "temperature": 24,
+    "weather": "SUNNY"
+  },
+  {
+    "name": "Islamabad",
+    "population": 1108872,
+    "area": 906.6,
+    "temperature": 23,
+    "weather": "RAINY"
+  },
+  {
+    "name": "Buhara",
+    "population": 280000,
+    "area": 143.1,
+    "temperature": 18,
+    "weather": "SUNNY"
+  },
+  {
+    "name": "Saraybosna",
+    "population": 347000,
+    "area": 141.6,
+    "temperature": 26,
+    "weather": "RAINY"
+  },
+  {
+    "name": "Uskup",
+    "population": 526502,
+    "area": 571.6,
+    "temperature": 19,
+    "weather": "RAINY"
+  },
+  {
+    "name": "Şam",
+    "population": 2132100,
+    "area": 190.1,
+    "temperature": 29,
+    "weather": "SUNNY"
+  },
+  {
+    "name": "Isfahan",
+    "population": 2243249,
+    "area": 551.6,
+    "temperature": 32,
+    "weather": "SUNNY"
+  }
+]
